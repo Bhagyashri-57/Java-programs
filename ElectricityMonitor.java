@@ -17,7 +17,7 @@ public class ElectricityMonitor {
             bill = 100 * 2 + 100 * 4 + (units - 200) * 6;
         }
 
-        System.out.println("Electricity Bill: ₹" + bill);
+        System.out.println("Electricity Bill: ₹ " + bill);
 
         if (units > 200) {
             System.out.println("Warning: High electricity consumption!");
