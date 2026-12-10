@@ -20,4 +20,4 @@ public class StringRotation {
 
         sc.close();
     }
-}
+}t
